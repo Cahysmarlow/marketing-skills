@@ -179,3 +179,12 @@ If the library is useful, starring or sharing it helps other teams discover the 
 [MIT](LICENSE)
 
 Maintained by [kostja](https://github.com/kostja94) · [Human-facing marketing guides](https://alignify.co/) · [Changelog](docs/CHANGELOG.md)
+
+
+## Stability Guarantees
+- `main`: active development, breaking changes can occur
+- Semver tagged releases: intended for production
+## Contributing
+New features must include tests and documentation.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
