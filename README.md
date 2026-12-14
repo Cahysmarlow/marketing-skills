@@ -188,3 +188,10 @@ Maintained by [kostja](https://github.com/kostja94) · [Human-facing marketing g
 New features must include tests and documentation.
 ## License
 [![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
+
+
+## Usage Notes
+All materials are shared for learning reference.
+Please respect copyright of original works.
+Open an issue if you find invalid content.
+⭐ Thanks for your support.
